@@ -78,6 +78,17 @@ def scrape_hangzhouwang():
             if m:
                 item["date"] = datetime.strptime(
                     m.group(1), "%Y-%m-%d %H:%M").replace(tzinfo=CST)
+            # 封面图：正文第一张图（/content/ 路径下，排除模板图/logo）
+            for im in re.finditer(
+                    r'<img[^>]+src="(https?://[^"]+?\.(?:jpe?g|png|gif|webp)'
+                    r'(?:\?[^"]*)?)"', body, re.I):
+                u = im.group(1)
+                # 只认与文章同域名的正文图，排除 pic.* 侧栏推荐图
+                host = item["link"].split("/")[2]
+                if ("/content/" in u and "templateRes" not in u
+                        and u.split("/")[2] == host):
+                    item["image"] = u
+                    break
         return item
 
     with ThreadPoolExecutor(max_workers=8) as ex:
@@ -163,10 +174,40 @@ def main():
         deduped.append(i)
     deduped = deduped[:MAX_ITEMS]
 
+    # 杭州网图片有防盗链（无 Referer 403），下载到仓库 images/ 再引用，
+    # 否则阅读器里图裂。旧图每轮清理，只留本轮用到的。
+    import hashlib
+    img_dir = OUT.parent / "images"
+    img_dir.mkdir(exist_ok=True)
+    keep = set()
+    for i in deduped:
+        src = i.get("image")
+        if not src:
+            continue
+        ext = src.rsplit(".", 1)[-1].split("?")[0].lower()
+        name = hashlib.md5(src.encode()).hexdigest()[:16] + "." + ext
+        dest = img_dir / name
+        if not dest.exists():
+            subprocess.run(
+                ["curl", "-sL", "--max-time", "20", "-A", UA,
+                 "-e", i["link"], "-o", str(dest), src],
+                capture_output=True, timeout=30)
+        if dest.exists() and dest.stat().st_size > 2000:
+            keep.add(name)
+            i["image"] = ("https://raw.githubusercontent.com/"
+                          "yongzhai0708-max/hangzhou-rss/main/images/"
+                          + name)
+        else:
+            dest.unlink(missing_ok=True)
+            i.pop("image", None)
+    for f in img_dir.iterdir():
+        if f.name not in keep:
+            f.unlink()
+
     now = datetime.now(CST)
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<rss version="2.0">',
+        '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">',
         "<channel>",
         "<title>杭州本地新闻（杭州网+杭州日报）</title>",
         "<link>https://www.hangzhou.com.cn/</link>",
@@ -183,8 +224,21 @@ def main():
             f'<guid isPermaLink="true">{escape(i["link"])}</guid>',
             f"<pubDate>{format_datetime(i['date'])}</pubDate>",
             f"<source>{escape(i['source'])}</source>",
-            "</item>",
         ]
+        img = i.get("image")
+        if img:
+            ext = img.rsplit(".", 1)[-1].split("?")[0].lower()
+            mime = {"jpg": "image/jpeg", "jpeg": "image/jpeg",
+                    "png": "image/png", "gif": "image/gif",
+                    "webp": "image/webp"}.get(ext, "image/jpeg")
+            lines += [
+                f'<enclosure url="{escape(img)}" type="{mime}"/>',
+                f'<media:content url="{escape(img)}" medium="image" '
+                f'type="{mime}"/>',
+                f"<description>{escape('<img src=\"' + img + '\"/>')}"
+                f"</description>",
+            ]
+        lines.append("</item>")
     lines += ["</channel>", "</rss>", ""]
     OUT.write_text("\n".join(lines), encoding="utf-8")
     print(f"共 {len(deduped)} 条 -> {OUT}", file=sys.stderr)
