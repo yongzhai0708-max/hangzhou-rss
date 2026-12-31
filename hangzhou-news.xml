@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
 <title>杭州本地新闻（杭州网+杭州日报）</title>
 <link>https://www.hangzhou.com.cn/</link>
 <description>杭州网、杭州日报数字报合并订阅；潮新闻、杭州在线、钱江晚报暂被站点反爬拦截，未能抓取。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 16:49:51 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 16:56:47 +0800</lastBuildDate>
 <item>
 <title>[杭州网] 跨年夜必看！12月31日杭州地铁运营时间有变，多个站点...</title>
 <link>https://ori.hangzhou.com.cn/ornews/content/2026-12/31/content_9446074.htm</link>
@@ -47,6 +47,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/chengshi/content/2026-12/31/content_9446025.htm</guid>
 <pubDate>Thu, 31 Dec 2026 14:21:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/976137ee2cb92784.png" type="image/png"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/976137ee2cb92784.png" medium="image" type="image/png"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/976137ee2cb92784.png"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] 走过十年，温暖上新！拱墅“有温度的课堂”聚焦十位老师的育人故事</title>
@@ -61,6 +64,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9446018.htm</guid>
 <pubDate>Thu, 31 Dec 2026 14:12:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/a6e15e0130623f53.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/a6e15e0130623f53.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/a6e15e0130623f53.jpg"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] 浙江面积最小的行政区定下五年目标：更好代表全省乃至全国参与全球竞争 12月28日，滨江区第七次党代会开幕，提出“高水平建设现代化科技新城”的五年目标。一座科技新城，既要有“顶天立地”的大企业，也要有“铺天盖地”的小企业。</title>
@@ -82,12 +88,22 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9446009.htm</guid>
 <pubDate>Thu, 31 Dec 2026 14:07:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/64ef565ec0cd8e98.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/64ef565ec0cd8e98.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/64ef565ec0cd8e98.jpg"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] 2026年杭州楼市收官 “高端住宅六兄弟”成交破260亿元</title>
 <link>https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9446008.htm</link>
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9446008.htm</guid>
 <pubDate>Thu, 31 Dec 2026 14:07:00 +0800</pubDate>
+<source>杭州网</source>
+</item>
+<item>
+<title>[杭州网] 机器人乐队登台杭州新年音乐会 科创之城奏响“未来之声”</title>
+<link>https://ori.hangzhou.com.cn/ornews/content/2026-12/31/content_9445943.htm</link>
+<guid isPermaLink="true">https://ori.hangzhou.com.cn/ornews/content/2026-12/31/content_9445943.htm</guid>
+<pubDate>Thu, 31 Dec 2026 12:22:00 +0800</pubDate>
 <source>杭州网</source>
 </item>
 <item>
@@ -117,6 +133,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9445820.htm</guid>
 <pubDate>Thu, 31 Dec 2026 09:40:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/8321e52e4a032212.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/8321e52e4a032212.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/8321e52e4a032212.jpg"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] 千年运河入童画！第十三届“发现杭州小画家”绘画展开幕</title>
@@ -131,6 +150,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/chengshi/content/2026-12/31/content_9445796.htm</guid>
 <pubDate>Thu, 31 Dec 2026 09:28:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/fcba9e282d5787a8.png" type="image/png"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/fcba9e282d5787a8.png" medium="image" type="image/png"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/fcba9e282d5787a8.png"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] 2026 告别“买了就涨”的杭州楼市</title>
@@ -138,6 +160,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9445818.htm</guid>
 <pubDate>Thu, 31 Dec 2026 09:24:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/8f4a94b05b60034a.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/8f4a94b05b60034a.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/8f4a94b05b60034a.jpg"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] 早熟45天、酸甜适口、含籽量减少 浙江首个自主选育的椪柑新品种诞生啦</title>
@@ -152,6 +177,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9445798.htm</guid>
 <pubDate>Thu, 31 Dec 2026 09:20:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/204832c339ebc6f2.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/204832c339ebc6f2.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/204832c339ebc6f2.jpg"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] “一双筷子里，原来还装着一座城市的故事”</title>
@@ -159,6 +187,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/jingji/content/2026-12/31/content_9445770.htm</guid>
 <pubDate>Thu, 31 Dec 2026 08:45:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/fdb2ac3c4efbd6d9.jpg" type="image/jpeg"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/fdb2ac3c4efbd6d9.jpg" medium="image" type="image/jpeg"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/fdb2ac3c4efbd6d9.jpg"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] 杭州翎湖今日开门迎客 元旦第一站，直接安排上</title>
@@ -630,13 +661,6 @@
 <source>杭州日报·A16版</source>
 </item>
 <item>
-<title>[杭州网] 机器人乐队登台杭州新年音乐会 科创之城奏响“未来之声”</title>
-<link>https://ori.hangzhou.com.cn/ornews/content/2026-12/31/content_9445943.htm</link>
-<guid isPermaLink="true">https://ori.hangzhou.com.cn/ornews/content/2026-12/31/content_9445943.htm</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
-<source>杭州网</source>
-</item>
-<item>
 <title>[杭州网] 新登东安里亮相，跟着考古发掘，回望古东安城</title>
 <link>https://hznews.hangzhou.com.cn/wghz/content/2026-12/30/content_9445610.htm</link>
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/wghz/content/2026-12/30/content_9445610.htm</guid>
@@ -670,6 +694,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/shehui/content/2026-12/30/content_9445544.htm</guid>
 <pubDate>Wed, 30 Dec 2026 18:57:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/38a4466090aa3de7.png" type="image/png"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/38a4466090aa3de7.png" medium="image" type="image/png"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/38a4466090aa3de7.png"/&gt;</description>
 </item>
 <item>
 <title>[杭州网] 元旦期间地铁出行时间有调整</title>
@@ -740,6 +767,9 @@
 <guid isPermaLink="true">https://hznews.hangzhou.com.cn/chengshi/content/2026-12/30/content_9445366.htm</guid>
 <pubDate>Wed, 30 Dec 2026 15:36:00 +0800</pubDate>
 <source>杭州网</source>
+<enclosure url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/736837529c0ca412.png" type="image/png"/>
+<media:content url="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/736837529c0ca412.png" medium="image" type="image/png"/>
+<description>&lt;img src="https://raw.githubusercontent.com/yongzhai0708-max/hangzhou-rss/main/images/736837529c0ca412.png"/&gt;</description>
 </item>
 </channel>
 </rss>
